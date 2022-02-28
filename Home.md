@@ -10,8 +10,9 @@ La première version du module permet une connection via Bluetooth avec une port
 - Simplifier la connection avec un QRCode généré automatiquement.
 
 ## Technologie
-Language de développement : Flutter
-IDE : IntellJ IDEA
+- Language de développement : Flutter
+- IDE : IntellJ IDEA
+- Smartphone de test : Pixel 6 Pro
 
 ## Conception
 ...
