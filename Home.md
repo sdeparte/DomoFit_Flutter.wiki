@@ -1,5 +1,5 @@
 # Version 1
-Vidéo de présentation : https://www.youtube.com/watch?v=bnIrBO5Ndsw
+_Vidéo de présentation : https://www.youtube.com/watch?v=bnIrBO5Ndsw_
 
 La première version du module permet une connection via Bluetooth avec une porté de 5 mètres environs. Cette version a pour inconvénient de nécessité d'être présent dans cette zone de porté pour pouvoir interagir avec le système.
 
